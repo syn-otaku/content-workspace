@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ContentAI – AI Content Workspace
 
-## Getting Started
+AI活用コンテンツ管理ダッシュボードのポートフォリオ作品です。
 
-First, run the development server:
+## 概要
+
+SaaSスタートアップ水準のダークモードUIで構築したコンテンツ管理ワークスペース。
+Notion・Linear・Vercelのデザインシステムを参考に、AI補助機能と分析ダッシュボードを統合しています。
+
+## 実装ページ
+
+| ページ | URL | 内容 |
+|--------|-----|------|
+| Dashboard | `/dashboard` | KPI・パフォーマンスチャート・スケジュール |
+| Drafts | `/drafts` | ドラフト管理（作成・編集・削除・AIレビュー） |
+| Analytics | `/analytics` | 月別ビュー数・エンゲージメント・上位コンテンツ |
+| Calendar | `/calendar` | 投稿スケジュールカレンダー |
+| AI Assistant | `/ai-assistant` | AIインサイトと自動化フロー管理 |
+| AI Chat | `/ai-chat` | AIとのリアルタイム対話 |
+| Templates | `/templates` | コンテンツテンプレートライブラリ |
+| Team | `/team` | チームメンバー管理・招待 |
+| Settings | `/settings` | プロフィール・通知・外観・API・セキュリティ |
+
+## 技術スタック
+
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **Charts**: Recharts
+- **Animation**: Framer Motion
+- **Icons**: Lucide React
+
+## 起動方法
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`http://localhost:3000` で確認できます。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## デザインの特徴
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Vercel/Linear水準のプレミアムダークテーマ（`#09090b` ベース）
+- Cyan/Emerald/Violetのアクセントカラー体系
+- framer-motionによるスムーズなページ遷移・カードアニメーション
+- モバイル対応（ハンバーガーメニュー・AIパネルドロワー）
+- トースト通知システム（全インタラクションにフィードバック）
